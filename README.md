@@ -43,6 +43,4 @@
 
 - GitHub: [kadamshreya2007-commits](https://github.com/)
 
-  <p align="center">
-  <img src=" "C:\Users\Shreya Kadam\Downloads\mysql-installer-web-community-8.0.46.0.msi"" width="600">
-</p>
+  

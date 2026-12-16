@@ -43,4 +43,8 @@
 
 - GitHub: [kadamshreya2007-commits](https://github.com/)
 
+<p align="center">
+  <img src="coding.jpg" width="600">
+</p>
+
   
